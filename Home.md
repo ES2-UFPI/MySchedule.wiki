@@ -10,10 +10,10 @@ Organizar de maneira automática e inteligente as atividades ou compromissos do 
 
 **Planejamos utilizar três camadas:**
 * Camada de Apresentação (View)
-onde ficaram as telas do usuario.
+onde ficaram as telas do usuário.
 
 * Camada de Negócio (Business)
-Onde vai ser tratadas as atividades e organizalas.
+Onde vai ser tratadas as atividades e organizá-las.
 
 * Camada de Dados (Data)
 Que vai guardar algumas informações das atividades e usuários.
