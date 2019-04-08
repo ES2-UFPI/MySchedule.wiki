@@ -19,7 +19,7 @@
 
 ### Papéis
    
-três participantes do projeto iram desenvlver o aplicatio e o lider ira avaliar e revisar os códigos feitos.
+Três dos participantes do projeto iram desenvolver o aplicatio e o lider irá avaliar e revisar os códigos feitos.
 
 |Papel       |Nome   | Github |
 |:-------------:|:-----------:|:---------:|
@@ -31,10 +31,10 @@ três participantes do projeto iram desenvlver o aplicatio e o lider ira avaliar
 
 ### História Planejada
 
-| Iteração|	Caso de Uso	|Pontos|	Estimativa de Duração|	Responsável	|Finalizada|
-|:-------:|:---------------:|:----:|:----------------------------:|:-----------------:|:-----------:|
-|1ª Iteração	|UC3	|1	|4 dias	|Lucas|  |	
-|1ª Iteração	|UC1	|8	|10 dias	|Matheus Alves|  |	
-|1ª Iteração	|UC2	|4	|7 dias	|Victor Ramos| |	
-|1ª Iteração	|UC4	|11	|15 dias	|Wesley Rafael e Victor Ramos| |	
-|1ª Iteração	|UC6	|3	|5 dias	|Luis Carlos|  |	
+| Iteração     |aso de Uso	|Pontos|	Estimativa de Duração|	Responsável	|Finalizada|
+|:------------:|:---------------:|:----:|:----------------------------:|:-----------------:|:-----------:|
+|1ª Iteração   |UC	|	|	|        |  |	
+|1ª Iteração	|UC	|	|	|        |  |	
+|1ª Iteração	|UC	|	|	|        |  |	
+|1ª Iteração	|UC	|	|	|        |  |	
+|1ª Iteração	|UC	|	|	|        |  |	
