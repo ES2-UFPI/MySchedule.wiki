@@ -12,14 +12,14 @@
 |Descrição           |Valor      |
 |:------------------:|:---------:|
 |Número da iteração  |1          |
-|   Data de início   |06/04/2019 |
+|Data de início      |06/04/2019 |
 |Data de término     |21/04/2019 |
 |Duração             |15 dias    |
 |Pontos planejados   |           |
 
 ### Papéis
    
-Três dos participantes do projeto iram desenvolver o aplicatio e o lider irá avaliar e revisar os códigos feitos.
+Três dos participantes do projeto iram desenvolver o aplicativo e o líder irá avaliar e revisar os códigos feitos.
 
 |Papel       |Nome   | Github |
 |:-------------:|:-----------:|:---------:|
@@ -31,8 +31,8 @@ Três dos participantes do projeto iram desenvolver o aplicatio e o lider irá a
 
 ### História Planejada
 
-| Iteração     |Caso de Uso	|Pontos|	Estimativa de Duração|	Responsável	|Finalizada|
-|:------------:|:---------------:|:----:|:----------------------------:|:-----------------:|:-----------:|
-|1ª Iteração   |UC1	         |	|	8                      |  Lucas Rodrigues  |             |	
-|1ª Iteração   |UC8	         |	|	15                     |    João Marcos e Guilherme|         |	
-|1ª Iteração   |UC2              |	|             5                |      Lucas       |              |	                                                                  
+| Iteração     |Caso de Uso	 |Pontos|	Estimativa de Duração  |Responsável            |Finalizada   |
+|:------------:|:---------------:|:----:|:----------------------------:|:---------------------:|:-----------:|
+|1ª Iteração   |UC1	         |	|	8 dias                 |  Lucas Rodrigues      |             |	
+|1ª Iteração   |UC8	         |	|	15 dias                |João Marcos e Guilherme|             |	
+|1ª Iteração   |UC2              |	|       5 dias                 |      Lucas            |             |	                                                                  
