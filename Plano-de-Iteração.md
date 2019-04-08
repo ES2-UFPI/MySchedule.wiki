@@ -31,10 +31,8 @@ Três dos participantes do projeto iram desenvolver o aplicatio e o lider irá a
 
 ### História Planejada
 
-| Iteração     |aso de Uso	|Pontos|	Estimativa de Duração|	Responsável	|Finalizada|
+| Iteração     |Caso de Uso	|Pontos|	Estimativa de Duração|	Responsável	|Finalizada|
 |:------------:|:---------------:|:----:|:----------------------------:|:-----------------:|:-----------:|
-|1ª Iteração   |UC	|	|	|        |  |	
-|1ª Iteração	|UC	|	|	|        |  |	
-|1ª Iteração	|UC	|	|	|        |  |	
-|1ª Iteração	|UC	|	|	|        |  |	
-|1ª Iteração	|UC	|	|	|        |  |	
+|1ª Iteração   |UC1	         |	|	8                      |  Lucas Rodrigues  |             |	
+|1ª Iteração   |UC8	         |	|	15                     |    João Marcos e Guilherme|         |	
+|1ª Iteração   |UC2              |	|             5                |      Lucas       |              |	                                                                  
