@@ -3,7 +3,7 @@
 Organizar de maneira automática e inteligente as atividades ou compromissos do usuário que utiliza o aplicativo.
 
 ## Tecnologias
-[Guilherme]
+Utilizaremos o React-Native, um framework que o Facebook desenvevolveu. Foi baseado no React e torna possivel a crição de aplicativos Android e iOS utilizando apenas javascript. O React-Native difere-se de outros frameworks javascript, pois seu código é transformado para a linguagem nativa do sistema operacional. 
 
 ## Arquitetura do Sistema
 ### Arquitetura em Camadas
