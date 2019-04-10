@@ -22,6 +22,21 @@ Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu
 Use este comando para instalar o Chocolatey: 
 > $ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 
+Agora, verifique se o Chocolatey foi instalado com sucesso digitando no terminal:
+> $ choco
+
+Instalando o Node, Python2 e a JDK8 (Java Development Kit 8).
+> choco install -y nodejs.install python2 jdk8
+
+`Caso possua o NodeJS já instalado em sua máquina, certifique-se que sua versão é superior à 7 e se possuir esteja o JDK instalado em sua máquina, certifique-se que sua versão seja a 8.`
+
+
+
+
+
 
 
  
+
+***
+``````
