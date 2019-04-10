@@ -21,3 +21,11 @@ Olá!!! Neste tutorial iremos aprender a como ativar a API Google Calendar, que 
 5. Podemos descobrir o tipo de credencial que será necessária respondendo um questionário simples e autoexplicativo, como é possível notar pela seguinte imagem:
 
 ![](https://i.imgur.com/yEjDnRg.png)
+
+6. O site da Google irá nos notificar que precisamos entrar com informações para configurar a tela de consentimento, seguindo o protocolo oAuth 2.0, para garantir a segurança das credenciais do usuário.
+
+![](https://i.imgur.com/0DsaDy8.png)
+
+7. Após a configuração de tela de consentimento do oAuth, podemos por fim criar um ID do cliente oAuth 2.0 e em seguida fazer o download das credenciais.
+
+![](https://i.imgur.com/UYXgYJj.png)
