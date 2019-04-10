@@ -2,9 +2,8 @@
 
 |Data        |Versão |Descrição                        |   Auto |
 |:----------:|:-----:|:-------------------------------:|:------:|
-|06/04/2019  |1.0.0  |Definição da 1ª iteração         | Gonçalo|
-|            |       |                                 |        |
-|            |       |                                 |        | 
+|09/04/2019  |1.0.0  |Definição da 1ª iteração         | Gonçalo|
+
 ## 1ª Iteração
 
 ### Informações básicas
@@ -12,10 +11,10 @@
 |Descrição           |Valor      |
 |:------------------:|:---------:|
 |Número da iteração  |1          |
-|Data de início      |06/04/2019 |
-|Data de término     |21/04/2019 |
+|Data de início      |09/04/2019 |
+|Data de término     |23/04/2019 |
 |Duração             |15 dias    |
-|Pontos planejados   |           |
+|Pontos planejados   |    44   |
 
 ### Papéis
    
@@ -33,7 +32,11 @@ Três dos participantes do projeto iram desenvolver o aplicativo e o líder irá
 
 | Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
-|1ª Iteração   |UC1-Criar  a tela de exibição de dia, semana e mês da atividades cadastradas| 8	| Lucas Rodrigues| - [ ]  |	
+|1ª Iteração|UC1-Criar a tela de exibição de dia, semana e mês da atividades cadastradas|8| Lucas Rodrigues| - \[ ]    Sim |	
 |1ª Iteração   |UC8-Criar algoritmo para inserir o tempo disponivel para alocação da atividade| 8 |Guilherme|    |	
 |1ª Iteração   |UC8-Criar algoritmo para organizar as atividades automaticamente| 21  | João Marcos e Lucas |  |
-|1ª Iteração   |UC2-Criar a tela de cadastro de atividade e o algoritmo  |5|      Lucas Rodrigues          |  |	                                                                  
+|1ª Iteração   |UC2-Criar a tela de cadastro de atividade e o algoritmo  |5|      Lucas Rodrigues          |  |	   
+
+
+- \[ ]         Sim
+
