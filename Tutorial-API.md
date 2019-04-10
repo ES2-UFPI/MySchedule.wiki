@@ -1,3 +1,4 @@
+Olá, neste tutorial iremos aprender a como ativar a API Google Calendar, que será utilizada para sincronização das atividades que o usuário já possui cadastradas no banco de dados na Google. Vale lembrar que este tutorial serve não apenas para a ativação do Google Calendar, mas também de qualquer outra API fornecida pelo Google em sua biblioteca de APIs.
 
 1. Para ativar a API Google Calendar, assim como qualquer outra API da Google, precisamos cadastrar o projeto no [Google Console](console.developers.google.com).
 
