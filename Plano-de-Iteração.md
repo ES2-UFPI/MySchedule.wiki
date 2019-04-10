@@ -31,8 +31,9 @@ Três dos participantes do projeto iram desenvolver o aplicativo e o líder irá
 
 ### História Planejada
 
-| Iteração     |Caso de Uso	 |Pontos|	Estimativa de Duração  |Responsável            |Finalizada   |
-|:------------:|:---------------:|:----:|:----------------------------:|:---------------------:|:-----------:|
-|1ª Iteração   |UC1	         |	|	8 dias                 |  Lucas Rodrigues      |             |	
-|1ª Iteração   |UC8	         |	|	15 dias                |João Marcos e Guilherme|             |	
-|1ª Iteração   |UC2              |	|       5 dias                 |      Lucas            |             |	                                                                  
+| Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
+|:------------:|:---------------:|:----:|:---------------------:|:-----------:|
+|1ª Iteração   |UC1-Criar  a tela de exibição de dia, semana e mês da atividades cadastradas          |	|  Lucas Rodrigues      |             |	
+|1ª Iteração   |UC8	         |	|João Marcos e Guilherme|             |	
+|1ª Iteração   |UC8              |      |
+|1ª Iteração   |UC2              |	|      Lucas            |             |	                                                                  
