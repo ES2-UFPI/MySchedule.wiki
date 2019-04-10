@@ -1,5 +1,5 @@
 # Windows
-## Iniciando com react
+## Instalando o React-Native
 O React Native é um projeto desenvolvido pelos engenheiros do Facebook, que consiste em uma série de ferramentas que permitem a criação de aplicações móveis nativas para a plataforma iOS e Android.
 
 ## Configurando o ambiente
@@ -79,6 +79,7 @@ abra seu Command Prompt ou PowerShell como administrador e execute o seguinte co
 $ C:\Android\Sdk\tools\bin\sdkmanager  "platform-tools" "platforms;android-27" "build-tools;27.0.3"
 
 Use y para aceitar todas as licenças.
+
 
 ***
 ``````
