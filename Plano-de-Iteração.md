@@ -32,11 +32,13 @@ Três dos participantes do projeto iram desenvolver o aplicativo e o líder irá
 
 | Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
-|1ª Iteração|UC1-Criar a tela de exibição de dia, semana e mês |8| Lucas Rodrigues|- \[ ]         Sim |	
+|1ª Iteração|UC1-Criar a tela de exibição de dia, semana e mês |8| Lucas Rodrigues|: - \[ ]         Sim :|	
 |1ª Iteração   |UC8-Criar algoritmo para inserir o tempo disponivel para alocação da atividade| 8 |Guilherme|    |	
 |1ª Iteração   |UC8-Criar algoritmo para organizar as atividades automaticamente| 21  | João Marcos e Lucas |  |
 |1ª Iteração   |UC2-Criar a tela de cadastro de atividade e o algoritmo  |5|Lucas Rodrigues|  - \[ ]         Sim  |	   
 
-
-- \[ ]         Sim
+### Retrospectiva
+## O que foi feito?
+## O que não foi feito?
+## Dificuldades
 
