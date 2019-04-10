@@ -4,7 +4,7 @@ O React Native é um projeto desenvolvido pelos engenheiros do Facebook, que con
 
 ## Configurando o ambiente
 Para configurar o ambiente no windows instalaremos 4 dependências:
-Node, Pytnhon2, JDK e a SDK do android.
+Node, Python2, JDK e a SDK do android.
 
 ## Chocolatey
 Para instalar as libs no windowns utilizaremos o gerenciador de pacotes do windowns, o chocolatey. Que possibilita instalar ferramentas dependências e ferramentas no sistema através de linha de comando. 
