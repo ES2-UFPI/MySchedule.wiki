@@ -82,7 +82,7 @@ Use y para aceitar todas as licenças.
 
 
 ***
-< Referências: 
+ Referências: 
 [https://docs.rocketseat.dev/ambiente-react-native/android/emulador](https://docs.rocketseat.dev/ambiente-react-native/android/emulador)
 ***
 ``````
