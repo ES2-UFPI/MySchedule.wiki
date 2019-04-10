@@ -80,7 +80,6 @@ $ C:\Android\Sdk\tools\bin\sdkmanager  "platform-tools" "platforms;android-27" "
 
 Use y para aceitar todas as licenças.
 
-
  
 
 ***
