@@ -7,7 +7,7 @@ Para configurar o ambiente no windows instalaremos 4 dependências:
 Node, Python2, JDK e a SDK do android.
 
 ## Chocolatey
-Para instalar as libs no windowns utilizaremos o gerenciador de pacotes do windowns, o chocolatey. Que possibilita instalar ferramentas dependências e ferramentas no sistema através de linha de comando. 
+Para instalar as libs no windows utilizaremos o gerenciador de pacotes do windows, o chocolatey. Que possibilita instalar dependências e ferramentas no sistema através de linha de comando. 
 
 Abra o prompt de comando ou powershell como adminstrador utilizando windowns + x. 
 ![](https://winaero.com/blog/wp-content/uploads/2016/11/WinX-menu-in-14971.png)
@@ -21,7 +21,7 @@ $ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -Inp
 $ Get-ExecutionPolicy
 ***
 
-Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu terminal, caso não apareça, pule para o passo seguinte.  
+Se aparecer como retorno a palavra "**restricted**", execute o próximo passo em seu terminal, caso não apareça, pule para o passo seguinte.  
 
  $ Set-ExecutionPolicy AllSigned
 ***
@@ -41,7 +41,7 @@ Instalando o Node, Python2 e a JDK8 (Java Development Kit 8).
 $ choco install -y nodejs.install python2 jdk8
 ***
 
->Caso possua o NodeJS já instalado em sua máquina, certifique-se que sua versão é superior à 7 e se possuir esteja o JDK instalado em sua máquina, certifique-se que sua versão seja a 8.
+>Caso possua o NodeJS já instalado em sua máquina, certifique-se que sua versão é superior à 7 e se possuir o JDK instalado em sua máquina, certifique-se que sua versão seja a 8.
 
 ## Instalando o CLI
 Agora com as dependências instaladas, vamos instalar o CLI (Command Line Interface) do React Native que nos ajudará na criação e teste de novos projetos. Será necessário reiniciar o prompt para que o comando funcione. 
