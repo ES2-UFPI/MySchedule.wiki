@@ -1,5 +1,5 @@
-# Windows
-## Instalando o React-Native
+# Instalando o React-Native no Windows
+## Sobre
 O React Native é um projeto desenvolvido pelos engenheiros do Facebook, que consiste em uma série de ferramentas que permitem a criação de aplicações móveis nativas para a plataforma iOS e Android.
 
 ## Configurando o ambiente
@@ -53,9 +53,9 @@ $ npm install -g react-native-cli
 Bom, se tudo deu certo, será possivel executar o comando: 
 
 react-native -h
-***
 
-Ele exibie uma lista de comandos possíveis para serem executados com o React Native CLI.
+Ele exibe uma lista de comandos possíveis para serem executados com o React Native CLI.
+***
 
 ## Configurando o SDK do Android no Windows 
 
@@ -81,5 +81,8 @@ $ C:\Android\Sdk\tools\bin\sdkmanager  "platform-tools" "platforms;android-27" "
 Use y para aceitar todas as licenças.
 
 
+***
+< Referências: 
+[https://docs.rocketseat.dev/ambiente-react-native/android/emulador](https://docs.rocketseat.dev/ambiente-react-native/android/emulador)
 ***
 ``````
