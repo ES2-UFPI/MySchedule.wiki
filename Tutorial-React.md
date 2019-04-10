@@ -11,24 +11,43 @@ Para instalar as libs no windowns utilizaremos o gerenciador de pacotes do windo
 ## Primeiro passo: 
 Abra o prompt de comando ou powershell como adminstrador utilizando windowns + x. 
 ### Caso tenha escolhido prompt de comando: 
-> $ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+$ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+***
+
 
 ### Caso tenha escolhido powershell
-> Get-ExecutionPolicy
+$ Get-ExecutionPolicy
+***
 
 Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu terminal, caso não apareça, pule para o passo seguinte.  
-> $ Set-ExecutionPolicy AllSigned
+
+ $ Set-ExecutionPolicy AllSigned
+***
 
 Use este comando para instalar o Chocolatey: 
-> $ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+
+ $ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+***
 
 Agora, verifique se o Chocolatey foi instalado com sucesso digitando no terminal:
-> $ choco
+
+ $ choco
+***
 
 Instalando o Node, Python2 e a JDK8 (Java Development Kit 8).
-> choco install -y nodejs.install python2 jdk8
 
-`Caso possua o NodeJS já instalado em sua máquina, certifique-se que sua versão é superior à 7 e se possuir esteja o JDK instalado em sua máquina, certifique-se que sua versão seja a 8.`
+$ choco install -y nodejs.install python2 jdk8
+***
+
+>Caso possua o NodeJS já instalado em sua máquina, certifique-se que sua versão é superior à 7 e se possuir esteja o JDK instalado em sua máquina, certifique-se que sua versão seja a 8.
+
+## Instalando o CLI
+Agora com as dependências instaladas, vamos instalar o CLI (Command Line Interface) do React Native que nos ajudará na criação e teste de novos projetos. Será necessário reiniciar o prompt para que o comando funcione. 
+
+$ npm install -g react-native-cli
+
+// ou yarn global add react-native-cli
+***
 
 
 
