@@ -1,1 +1,27 @@
-# Instalação React 
+# Windowns
+## Iniciando com react
+O React Native é um projeto desenvolvido pelos engenheiros do Faceboo, que consiste em uma série de ferramentas que permitem a criação de aplicações móveis nativas para a plataforma iOS e Android.
+
+## Configurando o ambiente
+Para configurar o ambiente no windowns instalaremos 4 dependências:
+Node, Pytnhon2, JDK e a SDK do android.
+
+## Chocolatey
+Para instalar as libs no windowns utilizaremos o gerenciador de pacotes do windowns, o chocolatey. Que possibilita instalar ferramentas dependências e ferramentas no sistema através de linha de comando. 
+## Primeiro passo: 
+Abra o prompt de comando ou powershell como adminstrador utilizando windowns + x. 
+### Caso tenha escolhido prompt de comando: 
+> $ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+
+### Caso tenha escolhido powershell
+> Get-ExecutionPolicy
+
+Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu terminal, caso não apareça, pule para o passo seguinte.  
+> $ Set-ExecutionPolicy AllSigned
+
+Use este comando para instalar o Chocolatey: 
+> $ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+
+
+
+ 
