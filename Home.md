@@ -22,3 +22,7 @@ Onde vai ser tratadas as atividades e organizá-las.
 * Camada de Dados (Data)
 Que vai guardar algumas informações das atividades e usuários.
 
+
+# Diagrama de Classes
+
+![](https://i.imgur.com/eIq8Osj.png)
