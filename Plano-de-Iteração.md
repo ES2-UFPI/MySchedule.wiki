@@ -36,6 +36,14 @@ Três dos participantes do projeto iram desenvolver o aplicativo e o líder irá
 |1ª Iteração   |UC8-Criar algoritmo para inserir o tempo disponivel para alocação da atividade| 8 |Guilherme|  <ul><li>- [ ] sim</li></ul>  |	
 |1ª Iteração   |UC8-Criar algoritmo para organizar as atividades automaticamente| 21  | João Marcos e Lucas |  <ul><li>- [ ] sim</li></ul> |
 |1ª Iteração   |UC2-Criar a tela de cadastro de atividade e o algoritmo  |5|Lucas Rodrigues|<ul><li>- [ ] sim</li></ul> |	   
+|1ª Iteração   |Criar navegação de telas  ||Guilherme|<ul><li>- [ ] sim</li></ul> |
+|1ª Iteração   | |||<ul><li>- [ ] sim</li></ul> |
+|1ª Iteração   | |||<ul><li>- [ ] sim</li></ul> |
+|1ª Iteração   | |||<ul><li>- [ ] sim</li></ul> |
+|1ª Iteração   | |||<ul><li>- [ ] sim</li></ul> |
+|1ª Iteração   | |||<ul><li>- [ ] sim</li></ul> |
+
+
 
 ## Retrospectiva
 ### O que foi feito?
