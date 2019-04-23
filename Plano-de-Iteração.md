@@ -48,6 +48,17 @@ Três dos participantes do projeto iram desenvolver o aplicativo e o líder irá
 
 ## Retrospectiva
 ### O que foi feito?
+Criar a tela de cadastro de atividade 
+ Criar navegação de telas 
+
 ### O que não foi feito?
+Criar a tela de exibição de dia
+Criar tela exibição de mês 
+Criar tela de exibição de semana
+Criar Tela para Inserir o tempo disponível
+Criar algoritmo para cadastro de atividade
+Criar algoritmo para inserir o tempo disponível para alocação da atividade
+
 ### Dificuldades
+Aprender a utilizar react-native, pois os membros do time tem pouco conhecimento.
 
