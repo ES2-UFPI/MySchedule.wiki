@@ -35,7 +35,7 @@ Três dos participantes do projeto iram desenvolver o aplicativo e o líder irá
 |1ª Iteração|UC1 - Criar a tela de exibição de dia |5| Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
 |1ª Iteração   |UC8 - Criar algoritmo para inserir o tempo disponível para alocação da atividade| 3 |Guilherme|  <ul><li>- [ ] sim</li></ul>  |	
 |1ª Iteração   |UC8 - Criar algoritmo para organizar as atividades automaticamente| 13  | João Marcos |  <ul><li>- [ ] sim</li></ul> |
-|1ª Iteração   |UC2 - Criar a tela de cadastro de atividade  |8|João Marcos|<ul><li>- [ ] sim</li></ul> |	   
+|1ª Iteração   |UC2 - Criar a tela de cadastro de atividade  |8|João Marcos|<ul><li>- [x] sim</li></ul> |	   
 |1ª Iteração   |UC1 - Criar navegação de telas  |3|Guilherme|<ul><li>- [x] sim</li></ul> |
 |1ª Iteração   |UC1 - Criar tela exibição de mês |5|Lucas Rodrigues|<ul><li>- [ ] sim</li></ul> |
 |1ª Iteração   |UC1 - Criar tela de exibição de semana |5|Lucas Rodrigues|<ul><li>- [ ] sim</li></ul> |
