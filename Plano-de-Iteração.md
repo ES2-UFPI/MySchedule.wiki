@@ -85,7 +85,7 @@ Estudar mais o desenvolvimento Mobile, talvez deixar de usar Reat e mudar para u
 |Data de início      |25/04/2019 |
 |Data de término     |09/05/2019 |
 |Duração             |15 dias    |
-|Pontos planejados   |         |
+|Pontos planejados   | 44        |
 
 ### Papéis
    
