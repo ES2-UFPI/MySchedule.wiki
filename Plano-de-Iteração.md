@@ -73,6 +73,8 @@ Estudar mais o desenvolvimento Mobile, talvez deixar de usar Reat e mudar para u
 
 
 
+
+
 ## 2ª Iteração
 
 ### Informações básicas
