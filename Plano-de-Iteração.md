@@ -62,3 +62,9 @@ Três dos participantes do projeto iram desenvolver o aplicativo e o líder irá
 ### Dificuldades
 Aprender a utilizar react-native, pois os membros do time tem pouco conhecimento.
 
+### Acões 
+
+Estudar mais o desenvolvimento Mobile, talvez deixar de usar Reat e mudar para uma plataforma de desenvolvimento mais fácil.
+
+
+
