@@ -5,6 +5,7 @@
 |09/04/2019  |1.0.0  |Definição da 1ª iteração         | Gonçalo|
 |25/04/2019  |2.0.0  |Definição da 2ª iteração         | Joao Marcos|
 
+
 ## 1ª Iteração
 
 ### Informações básicas
@@ -111,5 +112,6 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |2ª Iteração   |UC2 - Criar Tela para Inserir o tempo disponível|5|Guilherme|<ul><li>- [ ] sim</li></ul> |
 |2ª Iteração   |UC2 - Criar algoritmo para cadastro de atividade |5|João Marcos|<ul><li>- [ ] sim</li></ul> |
 |2ª Iteração   |UC2 - Criar notificacao de alerta de atividade |3|Goncalo|<ul><li>- [ ] sim</li></ul> |
+|2ª Iteração   |  Criar tela de login |3|Lucas Rodrigues|<ul><li>- [ ] sim</li></ul> |
 
 
