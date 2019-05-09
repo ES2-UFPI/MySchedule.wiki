@@ -138,3 +138,42 @@ Definição falha da estrutura do aplicativo
 Estudar mais o desenvolvimento Mobile
 organizar melhor a estrutura do aplicativo
 
+
+## 3ª Iteração
+
+### Informações básicas
+
+|Descrição           |Valor      |
+|:------------------:|:---------:|
+|Número da iteração  |3          |
+|Data de início      |09/05/2019 |
+|Data de término     |23/05/2019 |
+|Duração             |15 dias    |
+|Pontos planejados   |22         |
+
+### Papéis
+   
+Todos os integrantes do grupo irão implementar e três irão analisar e revisar o código implementado.
+
+|Papel       |Nome   | Github |
+|:-------------:|:-----------:|:---------:|
+|Desenvolvedor/Avaliador     |Gonçalo      |@goncaloneto13
+|Desenvolvedor  |Guilherme Ferreira|@guilhermePy
+|Desenvolvedor/Avaliador  |João Marcos |@joaomarcus13
+|Desenvolvedor/Avaliador  |Lucas Rodrigues  |@marmitoTH
+
+### História Planejada
+
+| Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
+|:------------:|:---------------:|:----:|:---------------------:|:-----------:|
+|3ª Iteração| Criar algoritmo de validação de login |2| Lucas Rodrigues |<ul><li>-[ ] sim</li></ul>|	
+|3ª Iteração| Criar algoritmo de validação de atividade |2| João Marcos |<ul><li>-[ ] sim</li></ul>|	
+|3ª Iteração| Configurar banco de dados de atividade |3| Guilherme |<ul><li>-[ ] sim</li></ul>|	   
+|3ª Iteração| Criar algoritimo para listagem de atividades do dia |1| Guilherme, Gonçalo |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Criar algoritmo para listagem de atividades da semana |1| Guilherme, Gonçalo |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Fazer tela de lista de atividades |2| Lucas, Guilherme |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Criar notificacao de alerta de atividade |1| Goncalo |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Organizar identidade visual da aplicação |3| Lucas Rodrigues |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Excluir atividade |2| Lucas, João Marcos |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Alterar informações da atividade |2| Guilherme, joão Marcos |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Configurar elementos visuais do react native |3| Guilherme |<ul><li>-[ ] sim</li></ul>|
