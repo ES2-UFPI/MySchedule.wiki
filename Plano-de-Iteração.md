@@ -109,11 +109,10 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |2ª Iteração   |UC8 - Criar algoritmo para organizar as atividades automaticamente| 13  | Goncalo |  <ul><li>- [ ] sim</li></ul> |	   
 |2ª Iteração   |UC1 - Criar tela exibição de mês |5|Lucas Rodrigues|<ul><li>- [ ] sim</li></ul> |
 |2ª Iteração   |UC1 - Criar tela de exibição de semana |5|Joao Marcos|<ul><li>- [ ] sim</li></ul> |
-|2ª Iteração   |UC2 - Criar Tela para Inserir o tempo disponível|5|Guilherme|<ul><li>- [ ] sim</li></ul> |
-|2ª Iteração   |UC2 - Criar algoritmo para cadastro de atividade |5|João Marcos|<ul><li>- [ ] sim</li></ul> |
+|2ª Iteração   |UC2 - Criar algoritmo para cadastro de atividade |5|João Marcos|<ul><li>- [x] sim</li></ul> |
 |2ª Iteração   |UC2 - Criar notificacao de alerta de atividade |3|Goncalo|<ul><li>- [ ] sim</li></ul> |
-|2ª Iteração   |  Criar tela de login |3|Lucas Rodrigues|<ul><li>- [ ] sim</li></ul> |
-|2ª Iteração   |  criar lista de atividades |3|Lucas Rodrigues|<ul><li>- [ ] sim</li></ul> |
+|2ª Iteração   |  Criar tela de login |3|Lucas Rodrigues|<ul><li>- [x] sim</li></ul> |
+|2ª Iteração   |  criar lista de atividades |3|Lucas Rodrigues|<ul><li>- [x] sim</li></ul> |
 
 
 ## Retrospectiva
