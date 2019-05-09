@@ -116,3 +116,26 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |2ª Iteração   |  criar lista de atividades |3|Lucas Rodrigues|<ul><li>- [ ] sim</li></ul> |
 
 
+## Retrospectiva
+### O que foi feito?
+* Tela de login 
+* Melhoramento de navegação de telas
+
+
+### O que não foi feito?
+* Criar a tela de exibição de dia
+* Criar tela exibição de mês 
+* Criar tela de exibição de semana
+* Criar Tela para Inserir o tempo disponível
+* Criar algoritmo para cadastro de atividade
+* Criar algoritmo para inserir o tempo disponível para alocação da atividade
+
+### Dificuldades
+Desenvolvimento utilizando react-native, pois os membros do time tem pouco conhecimento.
+Dificuldade de integrantes do grupo em ajudar os demais 
+Definição falha da estrutura do aplicativo
+
+### Acões 
+Estudar mais o desenvolvimento Mobile
+organizar melhor a estrutura do aplicativo
+
