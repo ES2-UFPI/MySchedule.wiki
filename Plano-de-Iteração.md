@@ -131,12 +131,13 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 
 ### Dificuldades
 Desenvolvimento utilizando react-native, pois os membros do time tem pouco conhecimento.
-Dificuldade de integrantes do grupo em ajudar os demais 
-Definição falha da estrutura do aplicativo
+Dificuldade de integrantes do grupo em ajudar os demais.
+Definição falha da estrutura do aplicativo.
 
 ### Acões 
-Estudar mais o desenvolvimento Mobile
-organizar melhor a estrutura do aplicativo
+Estudar mais o desenvolvimento Mobile.
+organizar melhor a estrutura do aplicativo.
+dividir melhor as atividades
 
 
 ## 3ª Iteração
