@@ -177,4 +177,4 @@ Todos os integrantes do grupo irão implementar e três irão analisar e revisar
 |3ª Iteração| Organizar identidade visual da aplicação |3| Lucas Rodrigues |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Excluir atividade |2| Lucas, João Marcos |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Alterar informações da atividade |2| Guilherme, joão Marcos |<ul><li>-[ ] sim</li></ul>|
-|3ª Iteração| Configurar elementos visuais do react native |3| Guilherme |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Configurar elementos visuais do react native |3| Guilherme |<ul><li>-[x] sim</li></ul>|
