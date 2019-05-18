@@ -175,7 +175,7 @@ Todos os integrantes do grupo irão implementar e três irão analisar e revisar
 |3ª Iteração| Fazer tela de lista de atividades |2| Lucas, Guilherme |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Criar notificacao de alerta de atividade |1| Goncalo |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Organizar identidade visual da aplicação |1| Lucas Rodrigues |<ul><li>-[ ] sim</li></ul>|
-|3ª Iteração| Excluir atividade |2| Lucas, João Marcos |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Excluir atividade |2| Lucas, João Marcos |<ul><li>-[x] sim</li></ul>|
 |3ª Iteração| Visualizar atividade |2| Lucas, João Marcos |<ul><li>-[x] sim</li></ul>|
 |3ª Iteração| Alterar informações da atividade |2| Guilherme, joão Marcos |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Configurar elementos visuais do react native |3| Guilherme |<ul><li>-[x] sim</li></ul>|
