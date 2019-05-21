@@ -169,7 +169,7 @@ Todos os integrantes do grupo irão implementar e três irão analisar e revisar
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
 |3ª Iteração| Criar algoritmo de validação de login |2| Lucas Rodrigues |<ul><li>-[ ] sim</li></ul>|	
 |3ª Iteração| Criar algoritmo de validação de atividade |2| João Marcos |<ul><li>-[x] sim</li></ul>|	
-|3ª Iteração| Configurar banco de dados de atividade |3| João Marcos, Gonçalo |<ul><li>-[x] sim</li></ul>|	   
+|3ª Iteração| Configurar banco de dados de atividade |4| João Marcos, Gonçalo |<ul><li>-[x] sim</li></ul>|	   
 |3ª Iteração| Criar algoritimo para listagem de atividades do dia |1| Guilherme, Gonçalo |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Criar algoritmo para listagem de atividades da semana |1| Guilherme, Gonçalo |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Fazer tela de lista de atividades |2| Gonçalo, Guilherme |<ul><li>-[x] sim</li></ul>|
@@ -177,5 +177,5 @@ Todos os integrantes do grupo irão implementar e três irão analisar e revisar
 |3ª Iteração| Organizar identidade visual da aplicação |1| Lucas Rodrigues |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Excluir atividade |2| Lucas, João Marcos |<ul><li>-[x] sim</li></ul>|
 |3ª Iteração| Visualizar atividade |2| Lucas, João Marcos |<ul><li>-[x] sim</li></ul>|
-|3ª Iteração| Alterar informações da atividade |2| Guilherme, joão Marcos |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Alterar informações da atividade |1| Guilherme, joão Marcos |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Configurar elementos visuais do react native |3| Guilherme |<ul><li>-[x] sim</li></ul>|
