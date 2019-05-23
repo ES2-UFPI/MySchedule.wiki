@@ -167,7 +167,7 @@ Todos os integrantes do grupo irão implementar e três irão analisar e revisar
 
 | Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
-|3ª Iteração| Criar algoritmo de validação de login |2| Lucas Rodrigues |<ul><li>-[ ] sim</li></ul>|	
+|3ª Iteração| Criar algoritmo de validação de login |2| Lucas Rodrigues |<ul><li>-[x] sim</li></ul>|	
 |3ª Iteração| Criar algoritmo de validação de atividade |2| João Marcos |<ul><li>-[x] sim</li></ul>|	
 |3ª Iteração| Configurar banco de dados de atividade |4| João Marcos, Gonçalo |<ul><li>-[x] sim</li></ul>|	   
 |3ª Iteração| Criar algoritimo para listagem de atividades do dia |1| Guilherme, Gonçalo |<ul><li>-[ ] sim</li></ul>|
