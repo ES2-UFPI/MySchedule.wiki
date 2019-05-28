@@ -148,8 +148,8 @@ dividir melhor as atividades
 |Descrição           |Valor      |
 |:------------------:|:---------:|
 |Número da iteração  |3          |
-|Data de início      |09/05/2019 |
-|Data de término     |23/05/2019 |
+|Data de início      |14/05/2019 |
+|Data de término     |28/05/2019 |
 |Duração             |15 dias    |
 |Pontos planejados   |22         |
 
