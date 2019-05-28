@@ -180,3 +180,26 @@ Todos os integrantes do grupo irão implementar e três irão analisar e revisar
 |3ª Iteração| Visualizar atividade |2| Lucas, João Marcos |<ul><li>-[x] sim</li></ul>|
 |3ª Iteração| Alterar informações da atividade |1| Guilherme, joão Marcos |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Configurar elementos visuais do react native |3| Guilherme |<ul><li>-[x] sim</li></ul>|
+
+## Retrospectiva
+### O que foi feito?
+* Algoritmo de validação de atividade
+* Banco de dados local de atividades
+* Visualizar atividade
+* Algoritmo de validação de login
+* Aperfeiçoamento da interface
+* Exclusão de atividade
+* Integração com o Firebase
+* Tela de lista de atividade
+* Autenticação de usuário
+* Listagem de atividades do dia
+
+### O que não foi feito?
+* Alterar informação da atividade
+* Criar algoritmo para listagem de atividade da semana
+
+### Dificuldades
+Gerenciamento de tempo por parte do time.
+
+### Acões 
+Se preparar para a próxima iteração e finalizar as atividades pendentes.
