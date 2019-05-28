@@ -174,7 +174,7 @@ Todos os integrantes do grupo irão implementar e três irão analisar e revisar
 |3ª Iteração| Criar algoritimo para listagem de atividades do dia |1| Guilherme, Gonçalo |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Criar algoritmo para listagem de atividades da semana |1| Guilherme, Gonçalo |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Fazer tela de lista de atividades |2| Gonçalo, Guilherme |<ul><li>-[x] sim</li></ul>|
-|3ª Iteração| Integração com Firebase |1| João Marcos |<ul><li>-[ ] sim</li></ul>|
+|3ª Iteração| Integração com Firebase |1| João Marcos |<ul><li>-[x] sim</li></ul>|
 |3ª Iteração| Organizar identidade visual da aplicação |1| Lucas Rodrigues |<ul><li>-[ ] sim</li></ul>|
 |3ª Iteração| Excluir atividade |2| Lucas, João Marcos |<ul><li>-[x] sim</li></ul>|
 |3ª Iteração| Visualizar atividade |2| Lucas, João Marcos |<ul><li>-[x] sim</li></ul>|
