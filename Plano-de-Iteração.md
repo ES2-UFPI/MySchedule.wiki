@@ -5,6 +5,7 @@
 |09/04/2019  |1.0.0  |Definição da 1ª iteração         | Gonçalo|
 |25/04/2019  |2.0.0  |Definição da 2ª iteração         | Joao Marcos|
 |07/05/2019  |2.0.1  |Adicao de atividade        | Joao Marcos|
+|09/05/2019  |3.0.0  |Definição da 3ª iteração       | Lucas Rodrigues|
 
 ## 1ª Iteração
 
