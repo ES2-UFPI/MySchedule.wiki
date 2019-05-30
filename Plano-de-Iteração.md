@@ -6,6 +6,7 @@
 |25/04/2019  |2.0.0  |Definição da 2ª iteração         | Joao Marcos|
 |07/05/2019  |2.0.1  |Adicao de atividade        | Joao Marcos|
 |09/05/2019  |3.0.0  |Definição da 3ª iteração       | Lucas Rodrigues|
+|30/05/2019|4.0.0|Definição da 4ª iteração|Guilherme|
 
 ## 1ª Iteração
 
@@ -203,3 +204,27 @@ Gerenciamento de tempo por parte do time.
 
 ### Acões 
 Se preparar para a próxima iteração e finalizar as atividades pendentes.
+
+4ª iteração 
+
+### Informações básicas
+
+|Descrição           |Valor      |
+|:------------------:|:---------:|
+|Número da iteração  |4          |
+|Data de início      |04/05/2019 |
+|Data de término     |18/06/2019 |
+|Duração             |12 dias    |
+|Pontos planejados   |    52   |
+
+### Papéis
+   
+Todos os integrantes do grupo irão implementar e dois irão analisar e revisar o código implementado.
+
+|Papel       |Nome   | Github |
+|:-------------:|:-----------:|:---------:|
+|Desenvolvedor/Avaliador     |Gonçalo      |@goncaloneto13
+|Desenvolvedor/ Avaliador  |Guilherme Ferreira|@guilhermePy
+|Desenvolvedor |João Marcos |@joaomarcus13
+|Desenvolvedor  |Lucas Rodrigues  |@marmitoTH
+
