@@ -205,7 +205,7 @@ Gerenciamento de tempo por parte do time.
 ### Acões 
 Se preparar para a próxima iteração e finalizar as atividades pendentes.
 
-4ª iteração 
+# 4ª iteração 
 
 ### Informações básicas
 
@@ -215,7 +215,7 @@ Se preparar para a próxima iteração e finalizar as atividades pendentes.
 |Data de início      |04/05/2019 |
 |Data de término     |18/06/2019 |
 |Duração             |12 dias    |
-|Pontos planejados   |    52   |
+|Pontos planejados   |    35   |
 
 ### Papéis
    
@@ -228,3 +228,15 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |Desenvolvedor |João Marcos |@joaomarcus13
 |Desenvolvedor  |Lucas Rodrigues  |@marmitoTH
 
+### História Planejada
+
+| Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
+|:------------:|:---------------:|:----:|:---------------------:|:-----------:|
+|4ª Iteração|UC4 - Adiar Atividade |3| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC5 - Terminar Atividade |3| Guilherme|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC3 - Alterar informações da Atividade |5| Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC8 - Algoritmo de sincronização de Atividades |8| João Marcos, Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC7 - Sincronização do API do google |1| Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC7 - Sincronização das atividades da API do google com o software |8| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC6 - Alerta de Atividade |3| João Marcos|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC1 - Listar atividades da Semana |4| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
