@@ -1,6 +1,6 @@
-Jest
+# Jest
 É um framework criado pelo facebook e utilizado para bateria de testes em React-Native. Ele é bastante rápido e possui vários recursos, excelente para testes unitários. 
-Configuração
+# Configuração
 A partir da versão 0.38 de react native, uma configuração Jest é incluída por padrão durante a execução do comando react-native init ou npm install quando criamos um projeto. A seguinte configuração deve ser adicionada automaticamente ao seu arquivo package.json:
 
 // package.json
@@ -11,9 +11,9 @@ A partir da versão 0.38 de react native, uma configuração Jest é incluída p
     "preset": "react-native"
   }
 
-Teste instantâneo
+# Teste instantâneo
 
-Vamos criar um teste instantâneo para um pequeno componente de introdução com algumas visualizações, componentes de texto e alguns estilos:
+Criaremos um teste instantâneo para um pequeno componente de introdução com algumas visualizações, componentes de texto e alguns estilos:
 
 // Intro.js
 import React, {Component} from 'react';
@@ -63,3 +63,40 @@ test('renders correctly', () => {
   const tree = renderer.create(<Intro />).toJSON();
   expect(tree).toMatchSnapshot();
 });
+
+Quando você executa yarn testou jest, isso produzirá um arquivo de saída como este:
+
+// __tests__/__snapshots__/Intro-test.js.snap
+exports[`Intro renders correctly 1`] = `
+<View
+  style={
+    Object {
+      "alignItems": "center",
+      "backgroundColor": "#F5FCFF",
+      "flex": 1,
+      "justifyContent": "center",
+    }
+  }>
+  <Text
+    style={
+      Object {
+        "fontSize": 20,
+        "margin": 10,
+        "textAlign": "center",
+      }
+    }>
+    Welcome to React Native!
+  </Text>
+  <Text
+    style={
+      Object {
+        "color": "#333333",
+        "marginBottom": 5,
+        "textAlign": "center",
+      }
+    }>
+    This is a React Native snapshot test.
+  </Text>
+</View>
+`;
+
