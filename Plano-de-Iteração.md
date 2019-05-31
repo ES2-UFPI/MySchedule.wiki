@@ -232,7 +232,7 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 
 | Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
-|4ª Iteração|UC4 - Adiar Atividade |3| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC4 - Adiar Atividade |3| João Marcos|  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC5 - Terminar Atividade |3| Guilherme|  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC3 - Alterar informações da Atividade |4| Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC8 - Algoritmo de sincronização de Atividades |1| João Marcos, Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
