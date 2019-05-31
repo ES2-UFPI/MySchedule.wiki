@@ -215,7 +215,7 @@ Se preparar para a próxima iteração e finalizar as atividades pendentes.
 |Data de início      |04/05/2019 |
 |Data de término     |18/06/2019 |
 |Duração             |12 dias    |
-|Pontos planejados   |    35   |
+|Pontos planejados   |    21   |
 
 ### Papéis
    
