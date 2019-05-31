@@ -234,9 +234,9 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
 |4ª Iteração|UC4 - Adiar Atividade |3| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC5 - Terminar Atividade |3| Guilherme|  <ul><li>- [ ] sim</li></ul>  |	
-|4ª Iteração|UC3 - Alterar informações da Atividade |5| Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC3 - Alterar informações da Atividade |4| Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC8 - Algoritmo de sincronização de Atividades |1| João Marcos, Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC7 - Sincronização do API do google |1| Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC7 - Sincronização das atividades da API do google com o software |2| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
-|4ª Iteração|UC6 - Alerta de Atividade |5| João Marcos|  <ul><li>- [ ] sim</li></ul>  |	
-|4ª Iteração|UC1 - Listar atividades da Semana |5| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC6 - Alerta de Atividade |3| João Marcos|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC1 - Listar atividades da Semana |4| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
