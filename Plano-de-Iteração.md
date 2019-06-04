@@ -235,7 +235,6 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |4ª Iteração|UC4 - Adiar Atividade |3| Lucas|  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC5 - Terminar Atividade |3| Lucas |  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC3 - Alterar informações da Atividade |4| Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
-|4ª Iteração|UC8 - Algoritmo de organizar Atividades |4| João Marcos, Lucas Rodrigues, Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
-
+|4ª Iteração|UC8 - Algoritmo de organizar Atividades |4| João Marcos, Lucas Rodrigues, Gonçalo|  <ul><li>- [ ] sim</li></ul>|	
 |4ª Iteração|UC6 - Alerta de Atividade |3| João Marcos|  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC1 - Listar atividades da Semana |4| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
