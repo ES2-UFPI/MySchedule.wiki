@@ -1,5 +1,5 @@
 # Jest
-É um framework criado pelo facebook e utilizado para bateria de testes em React-Native. Ele é bastante rápido pois conseguimos executar testes em paralelo, já que seus testes tem um estado global único. Além disso, ele possui vários recursos excelentes para testes unitários.
+É um framework criado pelo facebook e utilizado para bateria de testes em React-Native. Ele é bastante rápido, pois conseguimos executar testes em paralelo, já que seus testes tem um estado global único. Além disso, ele possui vários recursos excelentes para testes unitários.
 Jest também oferece uma boa documentação, é bastante seguro graças aos teste de estado global único e pode ser extendido para atender nossas necessidades. 
 # Configuração
 A partir da versão 0.38 de react native, uma configuração Jest é incluída por padrão durante a execução do comando react-native init ou npm install, para controle de versão, gerenciamento de pacotes e dependências.
