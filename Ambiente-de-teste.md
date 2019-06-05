@@ -1,8 +1,9 @@
 # Jest
-É um framework criado pelo facebook e utilizado para bateria de testes em React-Native. Ele é bastante rápido pois conseguimos executar testes em paralelo, já que seus testes tem um estado global único  e possui vários recursos excelentes para testes unitários.
-Além disso, jest esta bem documentado, é bastante seguro graças aos teste de estado global único, requer pouca documentação e pode ser extendido para atender nossas necessidades. 
+É um framework criado pelo facebook e utilizado para bateria de testes em React-Native. Ele é bastante rápido pois conseguimos executar testes em paralelo, já que seus testes tem um estado global único. Além disso, ele possui vários recursos excelentes para testes unitários.
+Jest também oferece uma boa documentação, é bastante seguro graças aos teste de estado global único e pode ser extendido para atender nossas necessidades. 
 # Configuração
-A partir da versão 0.38 de react native, uma configuração Jest é incluída por padrão durante a execução do comando react-native init ou npm install quando criamos um projeto. A seguinte configuração deve ser adicionada automaticamente ao seu arquivo package.json:
+A partir da versão 0.38 de react native, uma configuração Jest é incluída por padrão durante a execução do comando react-native init ou npm install, para controle de versão, gerenciamento de pacotes e dependências.
+A seguinte configuração deve ser adicionada automaticamente ao seu arquivo package.json:
 
 ```// package.json  
   "scripts": {  
@@ -110,3 +111,7 @@ Resultado
 Ao final do teste, receberemos a resposta no CMD. Se o tudo funcionar bem, é mostrado uma tag escrita PASS indicando que o nosso código passou no teste, também é mostrado o caminho do arquivo onde o teste se encontra e o tempo de execução do mesmo. Note que apesar do teste para o componente APP.js não ter sido criado por nós durante esse tutorial, o teste desse componente foi criado no momento que executamos o comando npm install.  
 
 ![Saída dos testes através do CMD](https://drive.google.com/uc?export=view&id=1c0VVxg0JqHiw7aKFD3taRlGs59K1qQu4)
+
+# Execução dos testes
+
+Utilizando jets podemos utilizar testes de snapshots que garantem que a interface não será modificada de forma inesperada, teste de métodos pertencentes a um componente, teste de props e funções mock. Sabendo disso, utilizaremos o jets principalmente nos testes snapshots, métodos que pertencem a um determinado componente e props que são utilizadas entre os componentes do nosso aplicativo. 
