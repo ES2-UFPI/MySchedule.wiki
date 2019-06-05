@@ -114,4 +114,4 @@ Ao final do teste, receberemos a resposta no CMD. Se o tudo funcionar bem, é mo
 
 # Execução dos testes
 
-Utilizando jets podemos utilizar testes de snapshots que garantem que a interface não será modificada de forma inesperada, teste de métodos pertencentes a um componente, teste de props e funções mock. Sabendo disso, utilizaremos o jets principalmente nos testes snapshots, métodos que pertencem a um determinado componente e props que são utilizadas entre os componentes do nosso aplicativo. 
+Utilizando jets podemos utilizar testes de snapshots que garantem que a interface não será modificada de forma inesperada, teste de métodos pertencentes a um componente, teste de props e funções mock. Sabendo disso, utilizaremos o jets principalmente para testes snapshots, teste de métodos que pertencem a um determinado componente e  testes de props que são utilizadas entre os componentes do nosso aplicativo. 
