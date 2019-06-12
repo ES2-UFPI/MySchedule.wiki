@@ -237,4 +237,15 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |4ª Iteração|UC3 - Alterar informações da Atividade |4| Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC8 - Algoritmo de organizar Atividades |4| João Marcos, Lucas Rodrigues, Gonçalo|  <ul><li>- [ ] sim</li></ul>|	
 |4ª Iteração|UC6 - Alerta de Atividade |3| João Marcos|  <ul><li>- [ ] sim</li></ul>  |	
-|4ª Iteração|UC1 - Listar atividades da Semana |4| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC1 - Listar atividades da Semana |4| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |
+
+# Testes	
+
+| Iteração     |Caso de Uso	 |Responsável            |Testes   |
+|:------------:|:---------------:|:---------------------:|:-----------:|
+|4ª Iteração|UC1 - Listar atividades da semana | Gonçalo |  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC5 - Terminar Atividade |  Lucas |  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC3 - Alterar informações da Atividade | Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
+|4ª Iteração|UC6 - Alerta de atividade | João Marcos|  <ul><li>- [ ] sim</li>|
+
+
