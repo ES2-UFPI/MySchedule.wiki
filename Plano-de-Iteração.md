@@ -249,4 +249,21 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |4ª Iteração|UC3 - Alterar informações da Atividade | Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC6 - Alerta de atividade | João Marcos|  <ul><li>- [ ] sim</li>|
 
+## Retrospectiva
+### O que foi feito?
+* Alerta de Atividade
+* Listar Atividades da semana
+
+### O que não foi feito?
+* Adiar atividade
+* Terminar atividade
+* Alterar informações da atividade
+* Organizar atividades
+* Testes
+
+### Dificuldades
+Falta de organização por parte do líder e equipe e adicionar testes ao programa que já possuía várias iterações entre seus componentes.
+
+### Ações 
+Tentar resolver algumas pendências em uma possível prova final.
 
