@@ -7,7 +7,7 @@
 |07/05/2019  |2.0.1  |Adicao de atividade        | Joao Marcos|
 |09/05/2019  |3.0.0  |Definição da 3ª iteração       | Lucas Rodrigues|
 |30/05/2019|4.0.0|Definição da 4ª iteração|Guilherme|
-|30/05/2019|4.0.1|Edição da 4ª iteração|Guilherme|
+|17/05/2019|4.0.1|Edição da 4ª iteração|Guilherme|
 
 ## 1ª Iteração
 
