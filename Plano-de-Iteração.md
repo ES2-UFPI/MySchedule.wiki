@@ -7,6 +7,7 @@
 |07/05/2019  |2.0.1  |Adicao de atividade        | Joao Marcos|
 |09/05/2019  |3.0.0  |Definição da 3ª iteração       | Lucas Rodrigues|
 |30/05/2019|4.0.0|Definição da 4ª iteração|Guilherme|
+|30/05/2019|4.0.1|Edição da 4ª iteração|Guilherme|
 
 ## 1ª Iteração
 
@@ -236,8 +237,8 @@ Todos os integrantes do grupo irão implementar e dois irão analisar e revisar 
 |4ª Iteração|UC5 - Terminar Atividade |3| Lucas |  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC3 - Alterar informações da Atividade |4| Guilherme |  <ul><li>- [ ] sim</li></ul>  |	
 |4ª Iteração|UC8 - Algoritmo de organizar Atividades |4| João Marcos, Lucas Rodrigues, Gonçalo|  <ul><li>- [ ] sim</li></ul>|	
-|4ª Iteração|UC6 - Alerta de Atividade |3| João Marcos|  <ul><li>- [ ] sim</li></ul>  |	
-|4ª Iteração|UC1 - Listar atividades da Semana |4| Gonçalo|  <ul><li>- [ ] sim</li></ul>  |
+|4ª Iteração|UC6 - Alerta de Atividade |3| João Marcos|  <ul><li>- [x] sim</li></ul>  |	
+|4ª Iteração|UC1 - Listar atividades da Semana |4| Gonçalo|  <ul><li>- [x] sim</li></ul>  |
 
 # Testes	
 
